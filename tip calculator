@@ -1,6 +1,6 @@
 print('This is a Tip Calculator')
 bill = float(input('What is your Total bill?\n'))
-tip = int(input('What percentage tip wpould you like to give? 10, 12 or 15\n'))
+tip_percent = int(input('What percentage tip wpould you like to give? 10, 12 or 15\n'))
 people = int(input('How many people are paying for the tip?\n'))
 
 if people < 1:
